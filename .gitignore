@@ -31,7 +31,9 @@ yarn-error.*
 *.pem
 
 # local env files
-.env*.local
+.env
+.env.example
+.env.local
 
 # typescript
 *.tsbuildinfo
@@ -41,3 +43,9 @@ example
 # generated native folders
 /ios
 /android
+
+# Contexts files
+Context/
+
+# passwords
+passwords.txt
